@@ -6,3 +6,9 @@ function add(a, b) {
 }
 
 export {add};
+
+function soustraire(a,b){
+    return a-b;
+}
+
+export {soustraire};
