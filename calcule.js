@@ -1,16 +1,35 @@
+const action = {
+    'add' : add,
+    'sou' : sou,
+    'mul' : mul,
+}
+let res = 0
 
-
-
-function add(a, b) {
-    return a + b;
+function add(list) {
+    res = 0
+    list.forEach(item => {res += +item})
+    return res
 }
 
-function multiply(a, b) {
-    return a * b;
+function sou(list) {
+    res = 0
+    list.forEach(item => {res -= +item})
+    return res
 }
 
-function soustraire(a,b){
-    return a-b;
+function mul(list) {
+    res = 1
+    list.forEach(item => {res *= +item})
+    return res
 }
 
-export {soustraire, add, multiply};
+
+
+
+
+if (process.argv.length <3){
+    console.log("0")
+}else{
+    const calcul = process.argv.slice(2)
+    console.log(action[calcul[0]](calcul.slice(1)))
+}
