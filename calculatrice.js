@@ -1,3 +1,3 @@
 import {add} from "calcule.js"
 
-add
+add(1,1)
